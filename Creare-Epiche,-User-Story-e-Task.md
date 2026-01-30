@@ -28,3 +28,5 @@ Esempio
 > Quando inserisco un Ticker (es. "VWCE"), un ISIN (es. "IE00BK5BQT80") o una parte del nome (es. "Vanguard All-World")\
 > Allora il sistema deve restituire una lista di risultati pertinenti estratti dal database/API
 
+# Task
+...TBD...
