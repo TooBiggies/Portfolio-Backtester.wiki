@@ -3,5 +3,6 @@
 * Mirko (mmitvr): DEV
 * Marco (theperu): DEV
 * Ciocc128: DEV
+* Fabrizio (Red): Tester
 * Vincenzo: PM / Scrum Master
 * Roberto: Tech Support
