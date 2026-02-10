@@ -11,7 +11,7 @@
 ## Descrizione User Story
 > Come `chi`\
 > voglio `cosa`\
-> in modo da `perché`\
+> in modo da `perché`
 
 Esempio
 > Come utente\
