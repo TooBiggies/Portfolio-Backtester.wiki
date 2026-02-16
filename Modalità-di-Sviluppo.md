@@ -1,2 +1,0 @@
-Ogni sviluppatore lavorerà all’interno di un branch dedicato, derivato da develop, seguendo la convenzione di naming dev-<gituser>.
-Una volta completata la propria issue, lo sviluppatore aprirà una Pull Request verso il branch develop.
