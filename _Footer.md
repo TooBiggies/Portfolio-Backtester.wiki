@@ -1,4 +1,5 @@
+Il progetto è pubblico ma gli utenti esterni saranno invitati ad utilizzare solo il main, mentre gli appartenenti all'organizzazione lavoreranno in develop e i suoi branch;  
 Ogni sviluppatore lavorerà all’interno di un branch dedicato, derivato da develop, seguendo la convenzione di naming dev-utente, dove utente è lo user di github;  
 Una volta completata la propria issue, lo sviluppatore aprirà una Pull Request verso il branch develop;  
 Se sarà necessario creare un branch per singola issue il naming sarà dev-utente-#issue;  
-Le PR andranno fatte verso develop solo dopo aver verificato il soddisfacimento degli Acceptance Criteria ed eliminato le parti non strettamente necessarie per il funzionamento del branch, mentre il main si utilizzerà per il passaggio in produzione. Se si ha bisogno di una branch di test dovrà prendere il nome di dev-utente-temp o dev-utente-issue-temp;
+Le PR andranno fatte verso develop solo dopo aver verificato il soddisfacimento degli Acceptance Criteria ed eliminato le parti non strettamente necessarie per la PR, mentre il main si utilizzerà per il passaggio in produzione. Se si ha bisogno di una branch di test dovrà prendere il nome di dev-utente-temp o dev-utente-issue-temp;
