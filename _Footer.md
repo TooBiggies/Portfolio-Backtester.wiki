@@ -2,7 +2,7 @@
 
 ## 🔥 Obiettivi
 - Dare un workflow chiaro per il team di sviluppo.
-- Separare la parte pubblica (solo `main`) dal lavoro interno dell’organizzazione (`develop` + branch dedicati).
+- Separare la parte dedicata al pubblico (solo `main`) dal lavoro interno dell’organizzazione (`develop` + branch dedicati).
 - Uniformare naming, PR e passaggio in produzione.
 
 ---
@@ -61,7 +61,7 @@ dev-camillofierro-8
 
 ---
 
-# 🧪 5. Branch Temporanei di Test
+# 🧪 5. Branch Temporanei di Test (Opzionale)
 Da utilizzare solo per test o prove rapide, **mai destinati a PR**.
 
 **Naming convention:**
@@ -90,16 +90,7 @@ dev-camillofierro-8-temp
 
 ---
 
-# 📥 7. Pull Request verso develop
-Ogni PR deve:
-- riferirsi a una specifica issue (se previsto)
-- essere completa e pulita da codice temporaneo
-- includere solo ciò che è necessario per la funzionalità
-- rispettare gli Acceptance Criteria
-
----
-
-# 🚢 8. Ruolo del main (Produzione)
+# 🚢 7. Ruolo del main (Produzione)
 Il branch `main` viene usato esclusivamente per:
 - versioni stabili
 - rilascio in produzione
@@ -108,21 +99,21 @@ Il passaggio `develop → main` avviene solo tramite **PR di release**, previa r
 
 ---
 
-# 📌 9. Schema Riassuntivo del Workflow
+# 📌 8. Schema Riassuntivo del Workflow
 ```
              +------------------------------+
-             |            MAIN               |
-             |     (Produzione Pubblica)     |
+             |            MAIN              |
+             |     (Produzione Pubblica)    |
              +------------------------------+
                           ↑
                  Release PR (validata)
                           ↑
              +------------------------------+
-             |           DEVELOP             |
-             |  (Sviluppo dell’Organizzazione) |
+             |           DEVELOP            |
+             |(Sviluppo dell’Organizzazione)|
              +------------------------------+
-                ↑            ↑            ↑
-  PR            |            |            |  PR
-                |            |            |
-   dev-user     dev-user-#issue      dev-user-temp
+                ↑            ↑            
+                |PR          |PR            
+                |            |            
+            dev-user  dev-user-#issue  <  dev-user-temp
 ```
